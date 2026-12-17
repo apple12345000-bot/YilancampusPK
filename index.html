@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>校園 PK 競技場｜課堂競賽工具站</title>
+<script>(function(){try{var t=localStorage.getItem('pk-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="arena">
+  <div class="arena-inner">
+    <div class="versus" aria-hidden="true"><span class="side red">RED</span><span class="vs">VS</span><span class="side blue">BLUE</span></div>
+    <h1>🏆 校園 PK 競技場</h1>
+    <p class="tagline">防災素養・知識搶答・班級競賽——開房、掃碼、全班上場！</p>
+    <div class="stats" id="stats"></div>
+    <div class="toolbar">
+      <input id="search" type="search" placeholder="搜尋工具…（按 / 或 Ctrl+K）" aria-label="搜尋工具">
+      <button id="themeBtn" type="button" aria-label="切換深淺色">🌙 深色</button>
+    </div>
+    <nav class="chips" id="chips" aria-label="分類篩選"></nav>
+  </div>
+</header>
+<main>
+  <section id="pinnedWrap" hidden>
+    <h2 class="section-title">📌 已釘選</h2>
+    <div class="grid" id="pinnedGrid"></div>
+  </section>
+  <section>
+    <h2 class="section-title" id="listTitle">全部工具</h2>
+    <div class="grid" id="grid"></div>
+    <p id="empty" class="empty" hidden>找不到符合的工具，換個關鍵字試試。</p>
+  </section>
+  <section id="recentWrap" hidden>
+    <h2 class="section-title">🕘 最近開啟</h2>
+    <div class="recent" id="recent"></div>
+  </section>
+</main>
+<footer>
+  <p>校園 PK 競技場 — 經原作者授權借用之課堂競賽工具，去識別化通用版；成績與設定只存在各裝置瀏覽器，不連任何後端。</p>
+</footer>
+<div class="modal-backdrop" id="qrModal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="qrTitle">
+    <h3 id="qrTitle"></h3>
+    <div id="qrBox" class="qr-box"></div>
+    <p id="qrUrl" class="qr-url"></p>
+    <div class="modal-actions">
+      <button id="qrCopy" type="button">複製連結</button>
+      <button id="qrClose" type="button">關閉</button>
+    </div>
+  </div>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="data/tools.js"></script>
+<script src="assets/qrcode.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

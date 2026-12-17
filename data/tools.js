@@ -1,0 +1,38 @@
+window.TOOLS = [
+  { id:"campus-pk", name:"校園 PK 賽", category:"disaster", icon:"🏆", path:"tools/campus-pk/",
+    desc:"跨班防災素養 PK：主持人開房、學生掃碼加入搶答，成績存本機可匯出 CSV，題庫可自訂。",
+    keywords:"防災 PK 競賽 搶答 跨班 PeerJS" },
+  { id:"disaster-literacy", name:"防災素養檢測挑戰", category:"disaster", icon:"🛡️", path:"tools/disaster-literacy/",
+    desc:"全班座號模式防災檢測，主持人即時看答題分布，題庫 CSV 可自訂匯入。",
+    keywords:"防災 素養 檢測 全班 座號" },
+  { id:"disaster-quiz", name:"防災知識王", category:"disaster", icon:"👑", path:"tools/disaster-quiz/",
+    desc:"防災題庫搶答遊戲，附主持人檢核表、學習單與簡報資源，題庫可自訂。",
+    keywords:"防災 知識王 搶答 學習單" },
+  { id:"quiz-module", name:"知識王搶答模組", category:"contest", icon:"⚡", path:"tools/quiz-module/",
+    desc:"通用搶答引擎：換上自己的 CSV 題庫就能辦任何科目的知識王競賽。",
+    keywords:"搶答 知識王 題庫 模組 通用" },
+  { id:"werewolf", name:"數位狼人殺", category:"contest", icon:"🐺", path:"tools/werewolf/",
+    desc:"手機連線狼人殺，主持人發牌、夜晚行動與投票都在裝置上完成。",
+    keywords:"狼人殺 桌遊 連線 班級遊戲" },
+  { id:"monopoly-game", name:"校園嘉年華大富翁", category:"contest", icon:"🎲", path:"tools/monopoly-game/",
+    desc:"擲骰走格答題的大富翁，題庫可匯入匯出，換成自己學校的在地題目。",
+    keywords:"大富翁 桌遊 擲骰 題庫" },
+  { id:"reading-town", name:"主題閱讀鎮", category:"classroom", icon:"📚", path:"tools/reading-town/",
+    desc:"閱讀闖關小鎮：書目問答累積進度，題庫 CSV 可自訂，成績存本機。",
+    keywords:"閱讀 書目 闖關 圖書" },
+  { id:"classroom-board", name:"班級大屏看板", category:"classroom", icon:"🖥️", path:"tools/classroom-board/",
+    desc:"教室大螢幕看板：行程、抽籤、計時與公告，班級清單可自定義，本機模式可用。",
+    keywords:"班級 看板 大屏 抽籤 行程" },
+  { id:"3d-print-factory", name:"3D 列印工廠", category:"maker", icon:"🏭", path:"tools/3d-print-factory/",
+    desc:"3D 列印學習卷軸遊戲：接單、選材、列印闖關，工廠名稱可自訂，進度可匯出。",
+    keywords:"3D列印 創客 工廠 遊戲" },
+  { id:"3dp-stations", name:"3DP 闖關機關", category:"maker", icon:"🧩", path:"tools/3dp-stations/",
+    desc:"兩關 3D 列印實務闖關＋學習單，作品存本機可下載作品卡。",
+    keywords:"3D列印 闖關 學習單 創客" }
+];
+window.CATEGORIES = [
+  { id:"disaster", name:"防災素養 PK", color:"#e63946" },
+  { id:"contest", name:"班級競賽遊戲", color:"#f77f00" },
+  { id:"classroom", name:"閱讀與班級經營", color:"#2a9d8f" },
+  { id:"maker", name:"創客與 3D 列印", color:"#4361ee" }
+];
